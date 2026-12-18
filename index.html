@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptop Shop Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <h2>💻 TechStore</h2>
+  <p>Laptop Shop Management</p>
+
+  <nav>
+    <button onclick="showPage('Dashboard')">Dashboard</button>
+    <button onclick="showPage('Products')">Products</button>
+    <button onclick="showPage('Categories')">Categories</button>
+    <button onclick="showPage('Sales')">Sales</button>
+    <button onclick="showPage('Customers')">Customers</button>
+    <button onclick="showPage('Suppliers')">Suppliers</button>
+    <button onclick="showPage('Inventory')">Inventory</button>
+    <button onclick="showPage('Purchases')">Purchases</button>
+    <button onclick="showPage('Payments')">Payments</button>
+    <button onclick="showPage('Expenses')">Expenses</button>
+    <button onclick="showPage('Employees')">Employees</button>
+    <button onclick="showPage('Warranty')">Warranty</button>
+    <button onclick="showPage('Reports')">Reports</button>
+    <button onclick="showPage('Settings')">Settings</button>
+  </nav>
+</aside>
+
+<main class="main">
+  <header>
+    <div>
+      <h1 id="pageTitle">Dashboard</h1>
+      <p>Laptop Shop Management System</p>
+    </div>
+    <span>💻 TechStore</span>
+  </header>
+
+  <section id="content"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
